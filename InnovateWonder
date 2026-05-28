@@ -1,0 +1,277 @@
+export default function InnovateWonderWebsite() {
+  const programs = [
+    {
+      title: "One-on-One Mentorship",
+      icon: "🤝",
+      description:
+        "Each participant is paired with a dedicated mentor who provides guidance, encouragement, accountability, and support tailored to their personal journey.",
+    },
+    {
+      title: "Leadership Development",
+      icon: "🚀",
+      description:
+        "Leadership training focused on communication, teamwork, problem-solving, decision-making, resilience, and confidence building.",
+    },
+    {
+      title: "Academic Success",
+      icon: "📚",
+      description:
+        "Mentorship, tutoring, and educational support to help young boys achieve academic excellence and unlock their full potential.",
+    },
+    {
+      title: "Character Building",
+      icon: "⭐",
+      description:
+        "Activities that promote integrity, responsibility, empathy, perseverance, respect, and emotional intelligence.",
+    },
+    {
+      title: "Community Service",
+      icon: "🌍",
+      description:
+        "Community outreach and volunteering projects that inspire social responsibility, compassion, and leadership through action.",
+    },
+    {
+      title: "Career Exploration",
+      icon: "💼",
+      description:
+        "Workshops and guest speakers exposing participants to career opportunities, entrepreneurship, and future pathways.",
+    },
+  ];
+
+  const values = [
+    "Integrity",
+    "Leadership",
+    "Confidence",
+    "Respect",
+    "Responsibility",
+    "Growth",
+  ];
+
+  return (
+    <div className="bg-black text-white min-h-screen overflow-hidden">
+      {/* HERO SECTION */}
+      <section className="relative min-h-screen flex items-center justify-center px-6 py-20 bg-gradient-to-br from-black via-slate-950 to-blue-950">
+        <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.4),transparent_40%)]"></div>
+
+        <div className="relative z-10 max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <p className="uppercase tracking-[0.3em] text-blue-400 font-semibold mb-6">
+              Non-Profit Organisation
+            </p>
+
+            <h1 className="text-5xl md:text-7xl font-black leading-tight mb-8">
+              Innovate <span className="text-blue-400">Wonder</span>
+            </h1>
+
+            <p className="text-slate-300 text-lg md:text-2xl leading-relaxed mb-8 max-w-2xl">
+              Empowering young boys to become confident, responsible,
+              resilient, and purpose-driven leaders through mentorship,
+              leadership development, education, and community engagement.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <button className="bg-blue-500 hover:bg-blue-400 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-2xl">
+                Join The Movement
+              </button>
+
+              <button className="border border-white/20 hover:bg-white/10 transition px-8 py-4 rounded-2xl text-lg font-semibold backdrop-blur-md">
+                Learn More
+              </button>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="rounded-[40px] border border-white/10 bg-white/5 backdrop-blur-xl p-10 shadow-2xl">
+              <div className="grid grid-cols-2 gap-6">
+                <div className="rounded-3xl bg-blue-500/20 border border-blue-400/20 p-6">
+                  <h3 className="text-5xl font-black mb-2">100+</h3>
+                  <p className="text-slate-300">Young Boys Impacted</p>
+                </div>
+
+                <div className="rounded-3xl bg-purple-500/20 border border-purple-400/20 p-6">
+                  <h3 className="text-5xl font-black mb-2">1:1</h3>
+                  <p className="text-slate-300">Mentorship Support</p>
+                </div>
+
+                <div className="rounded-3xl bg-emerald-500/20 border border-emerald-400/20 p-6">
+                  <h3 className="text-5xl font-black mb-2">24/7</h3>
+                  <p className="text-slate-300">Guidance & Encouragement</p>
+                </div>
+
+                <div className="rounded-3xl bg-orange-500/20 border border-orange-400/20 p-6">
+                  <h3 className="text-5xl font-black mb-2">∞</h3>
+                  <p className="text-slate-300">Future Possibilities</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT SECTION */}
+      <section className="py-24 px-6 bg-slate-950">
+        <div className="max-w-6xl mx-auto text-center">
+          <p className="text-blue-400 uppercase tracking-[0.3em] mb-4 font-semibold">
+            Our Mission
+          </p>
+
+          <h2 className="text-4xl md:text-6xl font-black mb-10">
+            Guiding Boys Into Purposeful Men
+          </h2>
+
+          <p className="text-slate-300 text-xl leading-relaxed max-w-5xl mx-auto">
+            In today’s rapidly changing world, the journey from boyhood to
+            manhood is filled with both challenges and opportunities. Innovate
+            Wonder exists to provide mentorship, leadership development, and
+            meaningful support systems that help young boys grow into confident,
+            resilient, disciplined, and compassionate leaders.
+          </p>
+        </div>
+      </section>
+
+      {/* PROGRAMS */}
+      <section className="py-24 px-6 bg-gradient-to-b from-slate-950 to-black">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-blue-400 uppercase tracking-[0.3em] mb-4 font-semibold">
+              What We Offer
+            </p>
+
+            <h2 className="text-4xl md:text-6xl font-black">
+              Our Core Programs
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {programs.map((program, index) => (
+              <div
+                key={index}
+                className="rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-lg p-8 hover:scale-[1.03] transition duration-300 shadow-2xl"
+              >
+                <div className="text-5xl mb-6">{program.icon}</div>
+
+                <h3 className="text-2xl font-bold mb-4">{program.title}</h3>
+
+                <p className="text-slate-300 leading-relaxed text-lg">
+                  {program.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* VALUES */}
+      <section className="py-24 px-6 bg-slate-950">
+        <div className="max-w-6xl mx-auto text-center">
+          <p className="text-blue-400 uppercase tracking-[0.3em] mb-4 font-semibold">
+            Core Values
+          </p>
+
+          <h2 className="text-4xl md:text-6xl font-black mb-16">
+            Building Strong Foundations
+          </h2>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+            {values.map((value, index) => (
+              <div
+                key={index}
+                className="rounded-3xl bg-gradient-to-br from-blue-600 to-indigo-700 p-8 text-xl font-bold shadow-2xl"
+              >
+                {value}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* IMPACT SECTION */}
+      <section className="py-24 px-6 bg-black">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <p className="text-blue-400 uppercase tracking-[0.3em] mb-4 font-semibold">
+              Why It Matters
+            </p>
+
+            <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">
+              Creating Future Leaders Through Mentorship
+            </h2>
+
+            <p className="text-slate-300 text-xl leading-relaxed mb-6">
+              We believe mentorship can change lives. By connecting young boys
+              with mentors, community leaders, educators, and role models, we
+              help them discover their identity, purpose, and potential.
+            </p>
+
+            <p className="text-slate-300 text-xl leading-relaxed">
+              Through leadership training, educational support, character
+              development, and community engagement, Innovate Wonder equips
+              participants with the tools they need to thrive academically,
+              socially, emotionally, and professionally.
+            </p>
+          </div>
+
+          <div className="rounded-[40px] overflow-hidden border border-white/10 bg-gradient-to-br from-blue-500/20 to-purple-500/20 p-10 backdrop-blur-xl shadow-2xl">
+            <div className="space-y-6">
+              <div className="bg-black/30 rounded-3xl p-6 border border-white/10">
+                <h3 className="text-2xl font-bold mb-2">🎯 Self-Confidence</h3>
+                <p className="text-slate-300">
+                  Empowering boys to believe in themselves and their abilities.
+                </p>
+              </div>
+
+              <div className="bg-black/30 rounded-3xl p-6 border border-white/10">
+                <h3 className="text-2xl font-bold mb-2">📈 Academic Growth</h3>
+                <p className="text-slate-300">
+                  Supporting educational achievement and future opportunities.
+                </p>
+              </div>
+
+              <div className="bg-black/30 rounded-3xl p-6 border border-white/10">
+                <h3 className="text-2xl font-bold mb-2">🌟 Positive Leadership</h3>
+                <p className="text-slate-300">
+                  Developing leaders who inspire change in their communities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="py-24 px-6 bg-gradient-to-br from-blue-950 via-slate-950 to-black text-center">
+        <div className="max-w-4xl mx-auto">
+          <p className="text-blue-400 uppercase tracking-[0.3em] mb-4 font-semibold">
+            Get Involved
+          </p>
+
+          <h2 className="text-4xl md:text-6xl font-black mb-8">
+            Be Part Of The Change
+          </h2>
+
+          <p className="text-slate-300 text-xl leading-relaxed mb-10">
+            Join us in empowering the next generation of young leaders through
+            mentorship, education, and community impact.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            <button className="bg-blue-500 hover:bg-blue-400 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-2xl">
+              Become A Mentor
+            </button>
+
+            <button className="border border-white/20 hover:bg-white/10 transition px-8 py-4 rounded-2xl text-lg font-semibold backdrop-blur-md">
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="border-t border-white/10 py-8 px-6 bg-black text-center text-slate-500">
+        <p>
+          © 2026 Innovate Wonder NPO • Empowering Young Men Through Mentorship
+        </p>
+      </footer>
+    </div>
+  );
+}
